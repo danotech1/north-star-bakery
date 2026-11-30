@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>North Star Bakery - Contact &amp; Pre-Orders</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <img src="bakery-logo.png" alt="North Star Bakery logo with a bread loaf outline and wheat stalks inside">
+        <h1>Contact &amp; Pre-Orders</h1>
+        <nav class="site-nav" aria-label="Main navigation">
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact &amp; Pre-Orders</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="content-section">
+            <h2>Get in Touch</h2>
+            <p>Whether you have a question about our products or would like to place a pre-order for pickup, we are happy to help. Fill out the form below and we will get back to you within one business day.</p>
+        </section>
+
+        <section class="content-section">
+            <h2>Inquiry and Pre-Order Form</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Your Contact Information</legend>
+                    <p>
+                        <label for="name">Full Name (required):</label>
+                        <input type="text" id="name" name="name" required>
+                    </p>
+                    <p>
+                        <label for="email">Email Address (required):</label>
+                        <input type="email" id="email" name="email" required>
+                    </p>
+                    <p>
+                        <label for="phone">Phone Number (optional):</label>
+                        <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="555-123-4567">
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Request Details</legend>
+                    <p>
+                        <label for="request-type">Request Type (required):</label>
+                        <select id="request-type" name="request-type" required>
+                            <option value="">-- Please select --</option>
+                            <option value="pre-order">Pre-Order</option>
+                            <option value="general-question">General Question</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="pickup-date">Preferred Pickup Date (for pre-orders):</label>
+                        <input type="date" id="pickup-date" name="pickup-date">
+                    </p>
+                    <p>
+                        <label for="items">Item Details (what would you like to order or ask about?):</label>
+                        <textarea id="items" name="items" rows="4" placeholder="For example: 2 signature sourdough loaves, 1 dozen butter croissants..."></textarea>
+                    </p>
+                    <p>
+                        <label for="allergies">Allergy Notes (if applicable):</label>
+                        <textarea id="allergies" name="allergies" rows="3" placeholder="Please list any allergies or dietary restrictions we should know about."></textarea>
+                    </p>
+                </fieldset>
+
+                <button type="submit">Submit Request</button>
+            </form>
+        </section>
+
+        <div class="contact-grid">
+            <section class="content-section">
+                <h2>Location Information</h2>
+                <p><strong>Address:</strong><br>
+                1420 Maple Street<br>
+                Northwood, CA 90210</p>
+                <p><strong>Phone:</strong> (555) 123-4567</p>
+                <p><strong>Email:</strong> hello@northstarbakery.com</p>
+                <p>We are located two blocks from the Maple Street commuter station, with street parking available on Maple and Pine Streets.</p>
+            </section>
+
+            <section class="content-section">
+                <h2>Hours of Operation</h2>
+                <ul>
+                    <li>Monday &ndash; Friday: 6:00 AM &ndash; 6:00 PM</li>
+                    <li>Saturday: 7:00 AM &ndash; 4:00 PM</li>
+                    <li>Sunday: 7:00 AM &ndash; 2:00 PM</li>
+                </ul>
+                <p><em>Pre-orders are recommended at least 48 hours in advance for cakes and large orders.</em></p>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2024 North Star Bakery. All rights reserved.</p>
+        <p>1420 Maple Street, Northwood, CA 90210 | (555) 123-4567</p>
+    </footer>
+</body>
+</html>
