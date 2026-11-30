@@ -21,6 +21,15 @@
     </header>
 
     <main>
+        <!-- Favorites panel: updated dynamically by favorites.js -->
+        <section class="favorites-panel" aria-live="polite">
+            <h2>My Favorites</h2>
+            <p id="favorites-empty">You haven't saved any favorites yet. Click "☆ Save" next to any product to add it here.</p>
+            <ul id="favorites-list" class="favorites-list"></ul>
+            <p id="favorites-summary"></p>
+            <p><a href="contact.html">Ready to order? Use your favorites to pre-fill our contact form &rarr;</a></p>
+        </section>
+
         <div class="products-grid">
             <section class="content-section">
                 <h2>Breads</h2>
@@ -30,10 +39,14 @@
                     <figcaption>Our Signature Loaf: a rustic sourdough with a crackling crust and a soft, tangy crumb.</figcaption>
                 </figure>
                 <ul>
-                    <li><strong>Signature Sourdough Loaf</strong> &ndash; $7.00 &ndash; Our flagship loaf with a deep, tangy flavor and chewy texture.</li>
-                    <li><strong>Whole Wheat Sandwich Bread</strong> &ndash; $6.00 &ndash; Soft, hearty, and perfect for everyday sandwiches.</li>
-                    <li><strong>Rosemary Olive Oil Boule</strong> &ndash; $8.00 &ndash; Fragrant rosemary and fruity olive oil baked into a golden round.</li>
-                    <li><strong>Seeded Multigrain Loaf</strong> &ndash; $7.50 &ndash; Packed with flax, sunflower, and pumpkin seeds for a wholesome crunch.</li>
+                    <li><strong>Signature Sourdough Loaf</strong> &ndash; $7.00 &ndash; Our flagship loaf with a deep, tangy flavor and chewy texture.
+                        <button type="button" class="fav-btn" data-product-id="sourdough" aria-pressed="false">☆ Save</button></li>
+                    <li><strong>Whole Wheat Sandwich Bread</strong> &ndash; $6.00 &ndash; Soft, hearty, and perfect for everyday sandwiches.
+                        <button type="button" class="fav-btn" data-product-id="wheat" aria-pressed="false">☆ Save</button></li>
+                    <li><strong>Rosemary Olive Oil Boule</strong> &ndash; $8.00 &ndash; Fragrant rosemary and fruity olive oil baked into a golden round.
+                        <button type="button" class="fav-btn" data-product-id="rosemary" aria-pressed="false">☆ Save</button></li>
+                    <li><strong>Seeded Multigrain Loaf</strong> &ndash; $7.50 &ndash; Packed with flax, sunflower, and pumpkin seeds for a wholesome crunch.
+                        <button type="button" class="fav-btn" data-product-id="multigrain" aria-pressed="false">☆ Save</button></li>
                 </ul>
             </section>
 
@@ -41,10 +54,14 @@
                 <h2>Pastries</h2>
                 <p>Start your morning with something special. Our pastries are made with real butter and baked in small batches throughout the day.</p>
                 <ul>
-                    <li><strong>Butter Croissant</strong> &ndash; $4.00 &ndash; Flaky, golden, and layered with rich European-style butter.</li>
-                    <li><strong>Cinnamon Roll</strong> &ndash; $4.50 &ndash; Soft brioche swirled with cinnamon sugar and topped with cream cheese frosting.</li>
-                    <li><strong>Seasonal Fruit Tart</strong> &ndash; $5.00 &ndash; Buttery tart shell filled with vanilla pastry cream and fresh seasonal fruit.</li>
-                    <li><strong>Chocolate Chip Cookie</strong> &ndash; $3.00 &ndash; Crisp edges, chewy center, and plenty of dark chocolate chunks.</li>
+                    <li><strong>Butter Croissant</strong> &ndash; $4.00 &ndash; Flaky, golden, and layered with rich European-style butter.
+                        <button type="button" class="fav-btn" data-product-id="croissant" aria-pressed="false">☆ Save</button></li>
+                    <li><strong>Cinnamon Roll</strong> &ndash; $4.50 &ndash; Soft brioche swirled with cinnamon sugar and topped with cream cheese frosting.
+                        <button type="button" class="fav-btn" data-product-id="cinnamon-roll" aria-pressed="false">☆ Save</button></li>
+                    <li><strong>Seasonal Fruit Tart</strong> &ndash; $5.00 &ndash; Buttery tart shell filled with vanilla pastry cream and fresh seasonal fruit.
+                        <button type="button" class="fav-btn" data-product-id="fruit-tart" aria-pressed="false">☆ Save</button></li>
+                    <li><strong>Chocolate Chip Cookie</strong> &ndash; $3.00 &ndash; Crisp edges, chewy center, and plenty of dark chocolate chunks.
+                        <button type="button" class="fav-btn" data-product-id="cookie" aria-pressed="false">☆ Save</button></li>
                 </ul>
             </section>
 
@@ -52,10 +69,14 @@
                 <h2>Cakes</h2>
                 <p>Whether you are celebrating a birthday, an anniversary, or just making it through the week, our cakes are made to order with care. Pre-order at least 48 hours in advance.</p>
                 <ul>
-                    <li><strong>Classic Vanilla Layer Cake</strong> &ndash; $35.00 &ndash; Six-inch two-layer cake with vanilla buttercream. Serves 8.</li>
-                    <li><strong>Chocolate Fudge Cake</strong> &ndash; $38.00 &ndash; Rich chocolate layers with silky fudge frosting. Serves 8.</li>
-                    <li><strong>Seasonal Fruit Cake</strong> &ndash; $40.00 &ndash; Light sponge cake with whipped cream and fresh seasonal fruit. Serves 8.</li>
-                    <li><strong>Custom Celebration Cake</strong> &ndash; Starting at $55.00 &ndash; Let us create a custom cake for your special occasion. Contact us for details.</li>
+                    <li><strong>Classic Vanilla Layer Cake</strong> &ndash; $35.00 &ndash; Six-inch two-layer cake with vanilla buttercream. Serves 8.
+                        <button type="button" class="fav-btn" data-product-id="vanilla-cake" aria-pressed="false">☆ Save</button></li>
+                    <li><strong>Chocolate Fudge Cake</strong> &ndash; $38.00 &ndash; Rich chocolate layers with silky fudge frosting. Serves 8.
+                        <button type="button" class="fav-btn" data-product-id="chocolate-cake" aria-pressed="false">☆ Save</button></li>
+                    <li><strong>Seasonal Fruit Cake</strong> &ndash; $40.00 &ndash; Light sponge cake with whipped cream and fresh seasonal fruit. Serves 8.
+                        <button type="button" class="fav-btn" data-product-id="fruit-cake" aria-pressed="false">☆ Save</button></li>
+                    <li><strong>Custom Celebration Cake</strong> &ndash; Starting at $55.00 &ndash; Let us create a custom cake for your special occasion. Contact us for details.
+                        <button type="button" class="fav-btn" data-product-id="custom-cake" aria-pressed="false">☆ Save</button></li>
                 </ul>
             </section>
         </div>
@@ -71,5 +92,8 @@
         <p>&copy; 2024 North Star Bakery. All rights reserved.</p>
         <p>1420 Maple Street, Northwood, CA 90210 | (555) 123-4567</p>
     </footer>
+
+    <script src="js/bakery-data.js"></script>
+    <script src="js/favorites.js"></script>
 </body>
 </html>
